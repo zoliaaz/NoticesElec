@@ -81,12 +81,11 @@
   ]
  },
  {
-  "name": "Programmateur / Horloge",
+  "name": "Interrupteur horaire / Horloge",
   "fam": "Commande et automatismes",
   "al": [
    "horloge",
-   "interrupteur horaire",
-   "programmateur"
+   "interrupteur horaire"
   ]
  },
  {
