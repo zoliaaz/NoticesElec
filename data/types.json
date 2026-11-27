@@ -1,0 +1,276 @@
+[
+ {
+  "name": "Disjoncteur",
+  "fam": "Protection",
+  "al": []
+ },
+ {
+  "name": "Interrupteur différentiel",
+  "fam": "Protection",
+  "al": [
+   "inter diff",
+   "ID"
+  ]
+ },
+ {
+  "name": "Disjoncteur différentiel",
+  "fam": "Protection",
+  "al": [
+   "DDR"
+  ]
+ },
+ {
+  "name": "Fusible / Porte-fusible",
+  "fam": "Protection",
+  "al": [
+   "coupe-circuit",
+   "cartouche"
+  ]
+ },
+ {
+  "name": "Parafoudre",
+  "fam": "Protection",
+  "al": []
+ },
+ {
+  "name": "Disjoncteur de branchement",
+  "fam": "Protection",
+  "al": [
+   "AGCP",
+   "disjoncteur EDF",
+   "disjoncteur abonné"
+  ]
+ },
+ {
+  "name": "Télérupteur",
+  "fam": "Commande et automatismes",
+  "al": []
+ },
+ {
+  "name": "Contacteur / Relais",
+  "fam": "Commande et automatismes",
+  "al": []
+ },
+ {
+  "name": "Contacteur jour/nuit",
+  "fam": "Commande et automatismes",
+  "al": [
+   "contacteur heures creuses",
+   "contacteur HC",
+   "J/N"
+  ]
+ },
+ {
+  "name": "Relais de signal tarifaire 175 Hz",
+  "fam": "Commande et automatismes",
+  "al": [
+   "relais 175 Hz",
+   "pulsadis",
+   "relais HC",
+   "relais EJP",
+   "relais tempo",
+   "télécommande centralisée"
+  ]
+ },
+ {
+  "name": "Minuterie",
+  "fam": "Commande et automatismes",
+  "al": [
+   "temporisateur",
+   "minuterie d'escalier"
+  ]
+ },
+ {
+  "name": "Programmateur / Horloge",
+  "fam": "Commande et automatismes",
+  "al": [
+   "horloge",
+   "interrupteur horaire",
+   "programmateur"
+  ]
+ },
+ {
+  "name": "Interrupteur crépusculaire",
+  "fam": "Commande et automatismes",
+  "al": [
+   "crépusculaire",
+   "cellule"
+  ]
+ },
+ {
+  "name": "Délesteur / Gestionnaire d'énergie",
+  "fam": "Commande et automatismes",
+  "al": [
+   "délestage",
+   "délesteur"
+  ]
+ },
+ {
+  "name": "Variateur / Gradateur",
+  "fam": "Commande et automatismes",
+  "al": [
+   "variateur"
+  ]
+ },
+ {
+  "name": "Interrupteur / Va-et-vient / Poussoir",
+  "fam": "Appareillage",
+  "al": [
+   "va-et-vient",
+   "bouton poussoir",
+   "BP"
+  ]
+ },
+ {
+  "name": "Prise de courant",
+  "fam": "Appareillage",
+  "al": [
+   "PC",
+   "prise 16A",
+   "prise 32A"
+  ]
+ },
+ {
+  "name": "Sortie de câble",
+  "fam": "Appareillage",
+  "al": []
+ },
+ {
+  "name": "Détecteur de mouvement / présence",
+  "fam": "Appareillage",
+  "al": [
+   "détecteur",
+   "PIR"
+  ]
+ },
+ {
+  "name": "Luminaire",
+  "fam": "Éclairage",
+  "al": []
+ },
+ {
+  "name": "Transformateur / Alimentation",
+  "fam": "Éclairage",
+  "al": [
+   "ballast",
+   "driver LED",
+   "alimentation LED"
+  ]
+ },
+ {
+  "name": "Thermostat / Régulation",
+  "fam": "Chauffage / ECS",
+  "al": [
+   "thermostat d'ambiance"
+  ]
+ },
+ {
+  "name": "Gestionnaire fil pilote",
+  "fam": "Chauffage / ECS",
+  "al": [
+   "fil pilote",
+   "programmateur fil pilote"
+  ]
+ },
+ {
+  "name": "Chauffe-eau / Thermostat ECS",
+  "fam": "Chauffage / ECS",
+  "al": [
+   "cumulus",
+   "ballon",
+   "thermostat chauffe-eau"
+  ]
+ },
+ {
+  "name": "Radiateur / Convecteur",
+  "fam": "Chauffage / ECS",
+  "al": [
+   "convecteur",
+   "panneau rayonnant"
+  ]
+ },
+ {
+  "name": "Plancher / Plafond chauffant",
+  "fam": "Chauffage / ECS",
+  "al": [
+   "PRE",
+   "plafond rayonnant"
+  ]
+ },
+ {
+  "name": "Compteur électrique",
+  "fam": "Comptage et tarification",
+  "al": [
+   "compteur électromécanique",
+   "compteur électronique",
+   "CBE",
+   "linky"
+  ]
+ },
+ {
+  "name": "Sous-compteur",
+  "fam": "Comptage et tarification",
+  "al": [
+   "compteur divisionnaire"
+  ]
+ },
+ {
+  "name": "VMC",
+  "fam": "Ventilation",
+  "al": [
+   "ventilation",
+   "extracteur"
+  ]
+ },
+ {
+  "name": "Interphone / Visiophone",
+  "fam": "Courant faible",
+  "al": []
+ },
+ {
+  "name": "Alarme / Détecteur",
+  "fam": "Courant faible",
+  "al": [
+   "centrale alarme"
+  ]
+ },
+ {
+  "name": "Coffret de communication / VDI",
+  "fam": "Courant faible",
+  "al": [
+   "RJ45",
+   "grade 1",
+   "grade 2",
+   "DTI"
+  ]
+ },
+ {
+  "name": "Antenne / TV",
+  "fam": "Courant faible",
+  "al": [
+   "répartiteur",
+   "amplificateur"
+  ]
+ },
+ {
+  "name": "Tableau / Coffret",
+  "fam": "Tableau",
+  "al": [
+   "tableau électrique",
+   "GTL"
+  ]
+ },
+ {
+  "name": "Motorisation / Volet / Portail",
+  "fam": "Motorisation",
+  "al": [
+   "volet roulant",
+   "portail"
+  ]
+ },
+ {
+  "name": "Autre",
+  "fam": "Autre",
+  "al": []
+ }
+]

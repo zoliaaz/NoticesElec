@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notices Archives – notices d'anciens appareils électriques</title>
+<meta name="description" content="Archive gratuite de notices d'anciens appareils électriques introuvables chez les fabricants : contacteurs, télérupteurs, programmateurs, horloges, relais… Notices PDF et schémas de raccordement.">
+<style>
+/* VOICE: atelier, pratique, sobre
+   IDEA: le classeur de notices de l'électricien
+   PICTURE: la liste elle-même, en haut
+   COLOUR and TYPE: ambre de chantier sur papier, police système
+   LAYOUT: une colonne, une carte par notice */
+:root{color-scheme:light dark;--bg:#f6f5f1;--card:#fff;--tx:#1d1d1b;--mut:#6b6a63;--ac:#b45309;--ac2:#fff;--bd:#e2e0d8;--red:#b91c1c;--ok:#15803d}
+@media(prefers-color-scheme:dark){:root{--bg:#161615;--card:#211f1d;--tx:#f0eee8;--mut:#a09d92;--bd:#38352f;--ac:#f59e0b;--ac2:#161615;--red:#f87171;--ok:#4ade80}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+header{padding:24px 16px 4px;max-width:920px;margin:auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}
+h1{margin:0;font-size:1.7rem;line-height:1.1}h1 span,.brand,a.dl{color:var(--ac)}
+p.sub{margin:4px 0 0;color:var(--mut)}
+main{max-width:920px;margin:auto;padding:8px 16px 40px}
+.bar,.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+input,select,textarea,button{font:inherit;font-size:16px;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:9px 12px}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+#q{flex:1 1 220px}.bar select{flex:1 1 150px}
+button{cursor:pointer;min-height:40px}button.p,button.on{background:var(--ac);color:var(--ac2);border-color:var(--ac);font-weight:600}
+button:disabled{opacity:.6;cursor:wait}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}
+.top b{font-size:1.1rem}.brand{font-weight:600}
+.cat,.note{color:var(--mut);font-size:.92rem}
+.refs{margin:6px 0}.tag{display:inline-block;background:var(--bg);border:1px solid var(--bd);border-radius:20px;padding:0 10px;font-size:.85rem;margin:2px 6px 2px 0}
+.tag.ref{font-weight:600;color:var(--tx)}.tag.hit{border-color:var(--ac);color:var(--ac)}
+.row2{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px}.vl{flex:1 1 320px}.vr{text-align:right}
+a{color:var(--ac)}a.dl{font-weight:600;text-decoration:none;white-space:nowrap}
+.sm{font-size:.85rem;padding:4px 10px;margin:4px 0 0 6px;min-height:34px}.danger{color:var(--red)}
+ul.src{margin:6px 0 2px;padding-left:18px;font-size:.9rem}ul.src li{margin:2px 0}
+.cplt{margin:8px 0;padding:8px 10px;border:1px solid var(--bd);border-left:4px solid var(--ac);border-radius:8px}.cplt.corr{border-left-color:var(--red)}.cplt b{font-size:.88rem}.cplt p{margin:2px 0 0;white-space:pre-wrap}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px;margin:10px 0}
+.gal a{display:block;text-decoration:none;color:var(--mut);font-size:.85rem;border:1px solid var(--bd);border-radius:8px;overflow:hidden}
+.gal img{display:block;width:100%;height:170px;object-fit:contain;background:#fff}.gal span{display:block;padding:4px 8px;background:var(--card)}
+.hl{outline:3px solid var(--ac);outline-offset:2px}
+dialog{border:1px solid var(--bd);border-radius:14px;background:var(--card);color:var(--tx);width:min(660px,96vw);max-height:92vh;overflow:auto;padding:20px}
+dialog::backdrop{background:#0009}dialog h2{margin:0 0 6px}
+label{display:block;font-size:.9rem;margin:12px 0 3px;color:var(--mut)}
+dialog input,dialog select,dialog textarea{width:100%}textarea{resize:vertical}
+.rw{display:flex;gap:8px;flex-wrap:wrap}.rw>*{flex:1 1 160px}
+.srow{display:flex;flex-wrap:wrap;gap:6px;padding:8px;border:1px dashed var(--bd);border-radius:8px;margin-bottom:6px}
+.srow>*{flex:1 1 140px;width:auto!important}.srow .sr{flex:2 1 200px}.srow button{flex:0 0 auto}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;background:var(--bg);border:1px solid var(--bd);border-radius:20px;padding:2px 4px 2px 10px;font-size:.88rem}
+.chip button{border:0;background:none;padding:0 6px;min-height:0;color:var(--red)}
+.empty{color:var(--mut);text-align:center;padding:28px 0}
+.msg{background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--ac);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:.92rem}
+.trow{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.trow input,.trow select{flex:1 1 160px}
+section.idx{max-width:920px;margin:auto;padding:0 16px 24px}section.idx h2{font-size:1rem;color:var(--mut);margin:0 0 6px}section.idx ul{margin:0;padding-left:18px;columns:2 280px;font-size:.92rem}
+footer{max-width:920px;margin:auto;padding:0 16px 32px;color:var(--mut);font-size:.85rem}
+@media(max-width:600px){.vr{text-align:left}h1{font-size:1.45rem}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>⚡ Notices <span>Archives</span></h1>
+  <p class="sub">Notices d'anciens appareils électriques, introuvables chez les fabricants.</p></div>
+  <button id="login" class="sm">Connexion</button>
+</header>
+<main>
+  <div id="warn"></div>
+  <div class="tabs" id="tabs"></div>
+  <div id="v_list">
+    <div class="bar">
+      <input id="q" type="search" placeholder="Rechercher : marque, référence, type, norme…">
+      <button class="p" id="add">+ Ajouter une notice</button>
+    </div>
+    <div class="bar"><select id="fb"></select><select id="ft"></select><select id="fs"></select></div>
+    <div id="count" class="note"></div>
+    <div id="list"><div class="empty">Chargement…</div></div>
+  </div>
+  <div id="v_adm" style="display:none"></div>
+</main>
+<section class="idx"><h2>Index des notices</h2><ul>
+<!--LISTE-->
+<li><a href="n/abbtwa1.html">Notice ABB TWA-1, TWA-2, 2CSM204365R1341… – Horloges astronomiques TWA-1 (1 canal) et TWA-2 (2 canaux)</a></li>
+<li><a href="n/bredf4.html">Notice Bis Electric BREDF4 – Boîtier relais 175 Hz Tempo / EJP / heures creuses, 4 contacts secs</a></li>
+<li><a href="n/hagereh136p.html">Notice Hager EH 136P, EH 135P – Programmateurs horaires fil pilote 24 h, 1 zone</a></li>
+<li><a href="n/leg04056.html">Notice Legrand 040 56, 040 59, 040 58… – Contacteurs modulaires 16/20 A Lexic (dont 040 56 heures creuses)</a></li>
+<li><a href="n/leg41911.html">Notice Legrand 419 11 – Détecteur de passage pour sonnerie</a></li>
+<!--/LISTE-->
+</ul></section>
+<footer>Les notices restent la propriété de leurs fabricants. Pour signaler une erreur ou demander le retrait d'un fichier, contactez le responsable du site.</footer>
+
+<dialog id="dlg">
+  <h2 id="dt"></h2>
+  <label>Marque *</label><input id="f_brand" list="brands"><datalist id="brands"></datalist>
+  <label>Référence(s) * — séparées par une virgule</label><textarea id="f_ref" rows="2" placeholder="ex. 047 12, 047 13"></textarea>
+  <label>Désignation</label><input id="f_name" placeholder="ex. Télérupteur 16 A 230 V">
+  <label>Type d'appareil</label><select id="f_cat"></select>
+  <div class="rw"><div><label>Version / variante (facultatif)</label><input id="f_ver"></div>
+  <div><label>Année ou période approx.</label><input id="f_year" placeholder="ex. 1985, années 80"></div></div>
+  <label>Comment reconnaître cette version ? (facultatif)</label><textarea id="f_note" rows="2" placeholder="couleur, bornier, numéro de série…"></textarea>
+  <label>Notice et schémas (PDF, photos, scans) *</label>
+  <div id="flist" class="chips"></div>
+  <input id="f_file" type="file" accept=".pdf,image/*" multiple style="margin-top:6px">
+  <input id="f_url" placeholder="ou lien https vers la notice (facultatif)" style="margin-top:6px">
+  <label>Informations complémentaires (facultatif)</label><textarea id="f_info" rows="3" placeholder="Ce qui n'est pas dans la notice : bornier, équivalence, remplacement…"></textarea>
+  <label>Corrections (facultatif)</label><textarea id="f_corr" rows="2" placeholder="Ce qui est faux ou ambigu dans la notice, et ce qui est juste"></textarea>
+  <label>Sources et normes</label><div id="srcs"></div>
+  <button type="button" class="sm" data-a="addsrc" style="margin-left:0">+ Ajouter une source</button>
+  <label>Liens avec d'autres notices</label>
+  <input id="f_link" list="entries" placeholder="Tapez une marque ou une référence, puis choisissez"><datalist id="entries"></datalist>
+  <div class="chips" id="chips"></div>
+  <p id="err" style="color:var(--red);margin:8px 0 0"></p>
+  <div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:14px">
+    <button type="button" id="del" class="danger" style="margin-right:auto">Supprimer</button>
+    <button type="button" id="cancel">Annuler</button><button type="button" class="p" id="save">Enregistrer</button>
+  </div>
+</dialog>
+
+<dialog id="dlog">
+  <h2>Connexion (responsable du site)</h2>
+  <p class="note">Les visiteurs n'en ont pas besoin. Cette clé permet d'enregistrer les notices dans votre dépôt GitHub. Elle reste dans ce navigateur, sur cet appareil.</p>
+  <div class="rw"><div><label>Compte GitHub</label><input id="c_owner"></div><div><label>Dépôt</label><input id="c_repo"></div></div>
+  <label>Branche</label><input id="c_branch" value="main">
+  <label>Clé d'accès (fine-grained token, droit « Contents : Read and write » sur ce dépôt)</label><input id="c_tok" type="password" autocomplete="off">
+  <p id="c_err" style="margin:8px 0 0"></p>
+  <div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:14px">
+    <button type="button" id="c_out" class="danger" style="margin-right:auto">Se déconnecter</button>
+    <button type="button" id="c_cancel">Fermer</button><button type="button" class="p" id="c_ok">Se connecter</button>
+  </div>
+</dialog>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[\s.\-_/'’,;:()§]/g,"");
+const rid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const FAMS=["Protection","Commande et automatismes","Appareillage","Éclairage","Chauffage / ECS","Comptage et tarification","Ventilation","Courant faible","Tableau","Motorisation","Autre"];
+const SK={norme:"Norme",guide:"Guide / UTE",fab:"Doc fabricant",res:"Gestionnaire de réseau",chant:"Retour de chantier",autre:"Autre"};
+const F={brand:"Marque",refs:"Références",cat:"Type",name:"Désignation",ver:"Version",year:"Année",note:"Repérage",info:"Infos complémentaires",corr:"Corrections"};
+let notices=[],types=[],sha={},cfg={},editor=false,tab="list",cur=null,dFiles=[],dLinks=[],local={};
+try{cfg=JSON.parse(localStorage.getItem("na_cfg")||"{}")}catch(e){}
+
+/* ---------- GitHub ---------- */
+const guess=()=>{const h=location.hostname,m=h.match(/^([^.]+)\.github\.io$/i);return{owner:m?m[1]:"",repo:m?(location.pathname.split("/").filter(Boolean)[0]||h):""}};
+const api=(p,o={})=>fetch(`https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}${p}`,{...o,headers:{Authorization:"Bearer "+cfg.tok,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28",...(o.headers||{})}});
+const encPath=p=>p.split("/").map(encodeURIComponent).join("/");
+const b64=bytes=>{let s="";for(let i=0;i<bytes.length;i+=0x8000)s+=String.fromCharCode.apply(null,bytes.subarray(i,i+0x8000));return btoa(s)};
+const txt64=t=>b64(new TextEncoder().encode(t));
+const un64=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,"")),c=>c.charCodeAt(0)));
+async function ghGet(path){
+  const r=await api(`/contents/${encPath(path)}?ref=${encodeURIComponent(cfg.branch||"main")}`);
+  if(r.status===404)return null;if(!r.ok)throw new Error("GitHub "+r.status+" en lisant "+path);
+  const j=await r.json();sha[path]=j.sha;
+  if(j.content)return un64(j.content);
+  const r2=await api(`/contents/${encPath(path)}?ref=${encodeURIComponent(cfg.branch||"main")}`,{headers:{Accept:"application/vnd.github.raw+json"}});return await r2.text();
+}
+async function jget(p){const r=await api(p);if(!r.ok)throw new Error("GitHub "+r.status);return r.json()}
+async function jsend(p,method,body){const r=await api(p,{method,body:JSON.stringify(body)});
+  if(!r.ok){const t=await r.text();throw new Error(r.status===422||r.status===409?"Le dépôt a changé entre-temps. Rechargez la page puis recommencez.":"GitHub "+r.status+" : "+t.slice(0,160))}return r.json()}
+async function repoTree(){const br=encodeURIComponent(cfg.branch||"main"),ref=await jget(`/git/ref/heads/${br}`),c=await jget(`/git/commits/${ref.object.sha}`),t=await jget(`/git/trees/${c.tree.sha}?recursive=1`);
+  return{head:ref.object.sha,tree:c.tree.sha,files:Object.fromEntries((t.tree||[]).filter(x=>x.type==="blob").map(x=>[x.path,x.sha]))}}
+/* Une seule modification (commit) du dépôt par enregistrement. changes : [{path,b64}] ou [{path,del:true}] */
+async function commit(changes,msg,prog){
+  const st=await repoTree();
+  if(sha["data/notices.json"]&&st.files["data/notices.json"]&&st.files["data/notices.json"]!==sha["data/notices.json"])
+    throw new Error("Les notices ont été modifiées depuis un autre appareil. Rechargez la page puis recommencez.");
+  const tree=[];let i=0;
+  for(const c of changes){
+    if(c.del){if(st.files[c.path])tree.push({path:c.path,mode:"100644",type:"blob",sha:null});continue}
+    prog&&prog(`Envoi ${++i}/${changes.filter(x=>!x.del).length}…`);
+    const b=await jsend("/git/blobs","POST",{content:c.b64,encoding:"base64"});tree.push({path:c.path,mode:"100644",type:"blob",sha:b.sha});
+    if(c.path==="data/notices.json")sha[c.path]=b.sha;
+  }
+  const t=await jsend("/git/trees","POST",{base_tree:st.tree,tree});
+  const cm=await jsend("/git/commits","POST",{message:msg,tree:t.sha,parents:[st.head]});
+  await jsend(`/git/refs/heads/${encodeURIComponent(cfg.branch||"main")}`,"PATCH",{sha:cm.sha});
+  return st;
+}
+const jsonCh=(path,obj)=>({path,b64:txt64(JSON.stringify(obj,null,1))});
+async function loadAll(){
+  if(editor){notices=JSON.parse(await ghGet("data/notices.json")||"[]");types=JSON.parse(await ghGet("data/types.json")||"[]")}
+  else{const g=async p=>{const r=await fetch(p,{cache:"no-store"});if(!r.ok)throw new Error(p+" introuvable");return r.json()};notices=await g("data/notices.json");types=await g("data/types.json")}
+}
+
+/* ---------- helpers ---------- */
+const refsOf=n=>(n.refs||[]).filter(Boolean);
+const byId=id=>notices.find(n=>n.id===id);
+const isImg=f=>!!f.img||/\.(png|jpe?g|gif|webp|svg)$/i.test(f.path||f.label||"");
+const urlOf=f=>f.path?(local[f.path]||encPath(f.path)):/^https:\/\//i.test(f.url||"")?f.url:"";
+const label=n=>(n.brand||"")+" · "+refsOf(n).join(", ")+(n.ver?" · "+n.ver:"");
+const keys=n=>refsOf(n).map(r=>norm(n.brand)+"|"+norm(r)+"|"+norm(n.ver));
+const dupOf=(d,id)=>notices.find(n=>n.id!==id&&keys(n).some(k=>keys(d).includes(k)));
+const others=n=>notices.filter(x=>x.id!==n.id&&norm(x.brand)===norm(n.brand)&&refsOf(x).some(r=>refsOf(n).some(s=>norm(s)===norm(r))));
+const aliasOf=c=>((types.find(t=>t.name===c)||{}).al||[]).join(" ");
+const srcTxt=s=>[s.ref,s.part,s.ed?"éd. "+s.ed:""].filter(Boolean).join(" · ");
+const hay=n=>[n.brand,refsOf(n).join(" "),n.name,n.cat,aliasOf(n.cat),n.ver,n.year,n.note,n.info,n.corr,...(n.sources||[]).map(s=>srcTxt(s)+" "+(s.note||""))].join(" ");
+const warn=m=>{$("warn").innerHTML=m?`<div class="msg">${esc(m)}</div>`:""};
+function typeOpts(sel,first){
+  const g={};types.forEach(t=>{const f=t.fam||"Autre";(g[f]=g[f]||[]).push(t.name)});
+  const fi=f=>{const i=FAMS.indexOf(f);return i<0?99:i};
+  return (first||"")+Object.keys(g).sort((a,b)=>fi(a)-fi(b)).map(f=>`<optgroup label="${esc(f)}">${g[f].map(o=>`<option${o===sel?" selected":""}>${esc(o)}</option>`).join("")}</optgroup>`).join("");
+}
+
+/* ---------- référencement ---------- */
+const baseUrl=()=>{if(/^https:$/.test(location.protocol)&&/\.github\.io$/i.test(location.hostname))return location.origin+location.pathname.replace(/[^/]*$/,"");
+  const o=(cfg.owner||"").toLowerCase();return (cfg.repo||"").toLowerCase()===o+".github.io"?`https://${o}.github.io/`:`https://${o}.github.io/${cfg.repo}/`};
+const shortRefs=n=>{const r=refsOf(n);return r.slice(0,3).join(", ")+(r.length>3?"…":"")};
+const pageTitle=n=>`Notice ${n.brand} ${shortRefs(n)}${n.name?" – "+n.name:""}`;
+const pageDesc=n=>{const t=`Notice ${n.brand} ${refsOf(n).join(", ")}${n.name?", "+n.name:""}${n.cat?" ("+n.cat+")":""}${n.year?", vers "+n.year:""}. Notice à télécharger`+((n.files||[]).some(isImg)?", schémas de raccordement":"")+(n.info?", informations complémentaires":"")+".";return t.length>300?t.slice(0,297)+"…":t};
+function pageHtml(n,base){
+  const up=f=>f.path?"../"+encPath(f.path):(/^https:\/\//i.test(f.url||"")?f.url:""),fs=n.files||[],im=fs.filter(f=>isImg(f)&&up(f)),dl=fs.filter(f=>!isImg(f)&&up(f)),ot=others(n);
+  const ln=[...new Set([...(n.links||[]),...notices.filter(x=>(x.links||[]).includes(n.id)).map(x=>x.id)])].map(byId).filter(Boolean);
+  const ld={"@context":"https://schema.org","@type":"TechArticle","headline":pageTitle(n),"inLanguage":"fr","about":{"@type":"Product","brand":{"@type":"Brand","name":n.brand},"name":n.name||refsOf(n)[0],"mpn":refsOf(n)[0],"category":n.cat||undefined},"url":base+"n/"+n.id+".html","dateModified":new Date(n.upd||Date.now()).toISOString().slice(0,10)};
+  return `<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(pageTitle(n))} | Notices Archives</title>
+<meta name="description" content="${esc(pageDesc(n))}">
+<link rel="canonical" href="${esc(base+"n/"+n.id+".html")}">
+<script type="application/ld+json">${JSON.stringify(ld).replace(/</g,"\\u003c")}</`+`script>
+<style>:root{color-scheme:light dark;--bg:#f6f5f1;--card:#fff;--tx:#1d1d1b;--mut:#6b6a63;--ac:#b45309;--bd:#e2e0d8;--red:#b91c1c}@media(prefers-color-scheme:dark){:root{--bg:#161615;--card:#211f1d;--tx:#f0eee8;--mut:#a09d92;--ac:#f59e0b;--bd:#38352f;--red:#f87171}}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:860px;margin:auto;padding:20px 16px 40px}a{color:var(--ac)}h1{font-size:1.6rem;line-height:1.15;margin:8px 0 4px}h2{font-size:1.1rem;margin:22px 0 6px}
+.sub{color:var(--mut);margin:0}.tag{display:inline-block;border:1px solid var(--bd);border-radius:20px;padding:0 10px;margin:2px 6px 2px 0;font-weight:600;background:var(--card)}.box{border:1px solid var(--bd);border-left:4px solid var(--ac);border-radius:8px;padding:8px 12px;background:var(--card);white-space:pre-wrap}.box.corr{border-left-color:var(--red)}
+figure{margin:10px 0;background:#fff;border:1px solid var(--bd);border-radius:8px;padding:8px}figure img{max-width:100%;height:auto;display:block;margin:auto}figcaption{color:#555;font-size:.9rem;margin-top:4px}footer{color:var(--mut);font-size:.85rem;margin-top:30px}</style>
+</head><body><main>
+<p><a href="../">← Toutes les notices</a></p>
+<h1>Notice ${esc(n.brand)} ${esc(shortRefs(n))}</h1>
+<p class="sub">${esc([n.name,n.cat,n.ver,n.year?"vers "+n.year:""].filter(Boolean).join(" · "))}</p>
+<p>Références couvertes : ${refsOf(n).map(r=>`<span class="tag">${esc(r)}</span>`).join("")}</p>
+${n.note?`<p>${esc(n.note)}</p>`:""}
+<h2>Télécharger la notice</h2>
+<ul>${dl.map(f=>`<li><a href="${esc(up(f))}">${esc(f.label||"Notice")}</a></li>`).join("")||"<li>Pas de fichier</li>"}</ul>
+${n.info?`<h2>Informations complémentaires</h2><div class="box">${esc(n.info)}</div>`:""}
+${n.corr?`<h2>Corrections</h2><div class="box corr">${esc(n.corr)}</div>`:""}
+${im.length?`<h2>Schémas</h2>${im.map(f=>`<figure><a href="${esc(up(f))}"><img src="${esc(up(f))}" alt="${esc((f.label||"Schéma")+" – "+n.brand+" "+refsOf(n)[0])}" loading="lazy"></a><figcaption>${esc(f.label||"")}</figcaption></figure>`).join("")}`:""}
+${(n.sources||[]).length?`<h2>Sources</h2><ul>${n.sources.map(x=>{const u=/^https:\/\//i.test(x.url||"")?x.url:"",t=srcTxt(x);return `<li>${esc(SK[x.k]||"Source")} : ${u?`<a href="${esc(u)}">${esc(t||"lien")}</a>`:esc(t)}${x.note?" — "+esc(x.note):""}</li>`}).join("")}</ul>`:""}
+${ot.length?`<h2>Autres versions</h2><ul>${ot.map(x=>`<li><a href="${esc(x.id)}.html">${esc(pageTitle(x))}</a></li>`).join("")}</ul>`:""}
+${ln.length?`<h2>Voir aussi</h2><ul>${ln.map(x=>`<li><a href="${esc(x.id)}.html">${esc(pageTitle(x))}</a></li>`).join("")}</ul>`:""}
+<footer>Notices Archives — archive de notices d'anciens appareils électriques. Les notices restent la propriété de leurs fabricants.</footer>
+</main></body></html>
+`}
+const sortedN=()=>[...notices].sort((a,b)=>(a.brand||"").localeCompare(b.brand||"")||(refsOf(a)[0]||"").localeCompare(refsOf(b)[0]||""));
+const listHtml=()=>"\n"+sortedN().map(n=>`<li><a href="n/${esc(n.id)}.html">${esc(pageTitle(n))}</a></li>`).join("\n")+"\n";
+const sitemap=base=>`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>${esc(base)}</loc></url>\n`+sortedN().map(n=>`<url><loc>${esc(base+"n/"+n.id+".html")}</loc><lastmod>${new Date(n.upd||Date.now()).toISOString().slice(0,10)}</lastmod></url>`).join("\n")+"\n</urlset>\n";
+/* pages à (ré)écrire : ids ; renvoie les changements index + sitemap + robots en plus */
+async function seoChanges(ids,removedIds){
+  const base=baseUrl(),ch=[];
+  for(const id of ids){const n=byId(id);if(n)ch.push({path:`n/${id}.html`,b64:txt64(pageHtml(n,base))})}
+  for(const id of removedIds||[])ch.push({path:`n/${id}.html`,del:true});
+  const ix=await ghGet("index.html");
+  if(ix&&ix.includes("<!--LISTE-->"))ch.push({path:"index.html",b64:txt64(ix.replace(/<!--LISTE-->[\s\S]*?<!--\/LISTE-->/,"<!--LISTE-->"+listHtml().replace(/\$/g,"$$$$")+"<!--/LISTE-->"))});
+  ch.push({path:"sitemap.xml",b64:txt64(sitemap(base))},{path:"robots.txt",b64:txt64(`User-agent: *\nAllow: /\nSitemap: ${base}sitemap.xml\n`)});
+  return ch;
+}
+async function regenAll(btn){
+  const st=await repoTree(),orph=Object.keys(st.files).filter(p=>/^n\/[^/]+\.html$/.test(p)&&!byId(p.slice(2,-5))).map(p=>p.slice(2,-5));
+  await commit([...await seoChanges(notices.map(n=>n.id),orph)],"Mise à jour du référencement",m=>btn&&(btn.textContent=m));
+}
+
+/* ---------- affichage ---------- */
+function head(){
+  const t=[["list","Catalogue"]];if(editor)t.push(["dup","Doublons"],["types","Types d'appareil"],["seo","Référencement"]);
+  $("tabs").innerHTML=t.length>1?t.map(([k,l])=>`<button data-tab="${k}" class="${tab===k?"on":""}">${l}</button>`).join(""):"";
+  $("v_list").style.display=tab==="list"?"":"none";$("v_adm").style.display=tab==="list"?"none":"";
+  $("add").style.display=editor?"":"none";$("login").textContent=editor?"Connecté ✓":"Connexion";
+}
+function card(n,q){
+  const fs=n.files||[],im=fs.filter(f=>isImg(f)&&urlOf(f)),dl=fs.filter(f=>!isImg(f)&&urlOf(f)),ot=others(n);
+  const ln=[...new Set([...(n.links||[]),...notices.filter(x=>(x.links||[]).includes(n.id)).map(x=>x.id)])].map(byId).filter(Boolean);
+  return `<div class="card" data-nid="${esc(n.id)}">
+  <div class="top"><span><span class="brand">${esc(n.brand)}</span>${n.name?` · <b>${esc(n.name)}</b>`:""}</span><span class="cat">${esc(n.cat||"")}</span></div>
+  <div class="refs">${refsOf(n).map(r=>`<span class="tag ref${q&&norm(r).includes(q)?" hit":""}">${esc(r)}</span>`).join("")}${n.ver?`<span class="tag">${esc(n.ver)}</span>`:""}${n.year?`<span class="tag">~${esc(n.year)}</span>`:""}</div>
+  ${n.note?`<div class="note">${esc(n.note)}</div>`:""}
+  ${n.info?`<div class="cplt"><b>Informations complémentaires</b><p>${esc(n.info)}</p></div>`:""}
+  ${n.corr?`<div class="cplt corr"><b>Corrections</b><p>${esc(n.corr)}</p></div>`:""}
+  ${im.length?`<div class="gal">${im.map(f=>`<a href="${esc(urlOf(f))}" target="_blank" rel="noopener" title="Ouvrir en grand"><img src="${esc(urlOf(f))}" alt="${esc(f.label||"Schéma")}" loading="lazy"><span>${esc(f.label||"Image")}</span></a>`).join("")}</div>`:""}
+  <div class="row2"><div class="vl">
+   ${(n.sources||[]).length?`<ul class="src">${n.sources.map(x=>{const u=/^https:\/\//i.test(x.url||"")?x.url:"",t=srcTxt(x);return `<li><span class="tag">${esc(SK[x.k]||"Source")}</span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t||"lien")}</a>`:esc(t)}${x.note?` <span class="note">— ${esc(x.note)}</span>`:""}</li>`}).join("")}</ul>`:""}
+   ${ot.length?`<div class="note">Autres versions : ${ot.map(x=>`<a href="#${esc(x.id)}" data-a="go" data-id="${esc(x.id)}">${esc(label(x))}</a>`).join(" · ")}</div>`:""}
+   ${ln.length?`<div class="note">Voir aussi : ${ln.map(x=>`<a href="#${esc(x.id)}" data-a="go" data-id="${esc(x.id)}">${esc(label(x))}</a>`).join(" · ")}</div>`:""}
+  </div><div class="vr">${dl.map(f=>`<a class="dl" href="${esc(urlOf(f))}" target="_blank" rel="noopener">${esc(f.label||"Notice")} ↗</a>`).join("<br>")||`<span class="note">Pas de fichier</span>`}
+   <div class="note"><a href="n/${esc(n.id)}.html">Page de la notice</a></div>${editor?`<div><button class="sm" data-a="edit" data-id="${esc(n.id)}">Modifier</button></div>`:""}</div></div></div>`;
+}
+function render(){
+  head();
+  const keep=(id,first,opts)=>{const v=$(id).value;$(id).innerHTML=first+opts.map(([val,l])=>`<option value="${esc(val)}"${val===v?" selected":""}>${esc(l)}</option>`).join("")};
+  $("ft").innerHTML=typeOpts($("ft").value,'<option value="">Tous les types</option>');
+  const b=[...new Set(notices.map(n=>n.brand).filter(Boolean))].sort();keep("fb",'<option value="">Toutes les marques</option>',b.map(x=>[x,x]));
+  const sm={};notices.forEach(n=>(n.sources||[]).forEach(s=>{if(s.ref&&s.k!=="chant")sm[norm(s.ref)]=sm[norm(s.ref)]||s.ref}));
+  keep("fs",'<option value="">Toutes les sources</option>',Object.entries(sm).sort((x,y)=>x[1].localeCompare(y[1])));
+  $("brands").innerHTML=b.map(x=>`<option value="${esc(x)}">`).join("");
+  const q=norm($("q").value),fb=$("fb").value,ft=$("ft").value,fs=$("fs").value;
+  const L=notices.filter(n=>(!fb||n.brand===fb)&&(!ft||n.cat===ft)&&(!fs||(n.sources||[]).some(s=>norm(s.ref)===fs))&&(!q||norm(hay(n)).includes(q)))
+    .sort((a,b)=>(a.brand||"").localeCompare(b.brand||"")||(refsOf(a)[0]||"").localeCompare(refsOf(b)[0]||""));
+  $("count").textContent=notices.length?`${notices.length} notice${notices.length>1?"s":""}${L.length!==notices.length?` · ${L.length} affichée${L.length>1?"s":""}`:""}`:"";
+  $("list").innerHTML=L.map(n=>card(n,q)).join("")||`<div class="empty">${notices.length?"Aucune notice ne correspond.":"La base est vide."}</div>`;
+  if(tab!=="list")renderAdm();
+}
+function renderAdm(){
+  let h="";
+  if(tab==="dup"){
+    const m={};notices.forEach(n=>keys(n).forEach(k=>(m[k]=m[k]||new Set()).add(n)));
+    h=Object.entries(m).filter(([,s])=>s.size>1).map(([k,s])=>`<div class="card"><b>${esc(k.replace(/\|/g," · "))}</b>${[...s].map(n=>`<div class="row2"><div>${esc(label(n))}</div><div><button class="sm" data-a="edit" data-id="${esc(n.id)}">Modifier</button></div></div>`).join("")}</div>`).join("")||'<div class="empty">Aucun doublon (même marque + référence + version).</div>';
+  }else if(tab==="seo"){
+    h=`<div class="card"><b>Référencement Google</b>
+    <p class="note">Chaque notice a sa propre page, mise à jour à chaque enregistrement, avec un plan du site (sitemap.xml) pour Google. Adresse du site : <b>${esc(baseUrl())}</b></p>
+    <p><button class="p sm" data-a="regen" style="margin-left:0">Tout régénérer</button> <span class="note">à faire une fois après la mise en ligne, ou si vous avez modifié des fichiers à la main.</span></p>
+    <p class="note">Pour Google Search Console : ajoutez la propriété « préfixe d'URL » avec l'adresse ci-dessus, validez avec le fichier HTML de vérification (à déposer dans le dépôt), puis dans « Sitemaps » envoyez <b>sitemap.xml</b>.</p></div>`;
+  }else{
+    const fo=f=>FAMS.map(x=>`<option${x===f?" selected":""}>${esc(x)}</option>`).join("");
+    h=types.map((t,i)=>`<div class="trow" data-i="${i}"><input class="tn" value="${esc(t.name)}"><select class="tf">${fo(t.fam)}</select><input class="ta" value="${esc((t.al||[]).join(", "))}" placeholder="synonymes, séparés par des virgules"><button class="sm" data-a="tsave">OK</button><button class="sm danger" data-a="tdel">✕</button></div>`).join("")+
+      `<div class="trow" data-i="-1"><input class="tn" placeholder="Nouveau type"><select class="tf">${fo("Autre")}</select><input class="ta" placeholder="synonymes (facultatif)"><button class="sm p" data-a="tsave">Ajouter</button></div>`;
+  }
+  $("v_adm").innerHTML=h;
+}
+
+/* ---------- formulaire ---------- */
+const srow=s=>`<div class="srow"><select class="sk">${Object.entries(SK).map(([k,v])=>`<option value="${k}"${s.k===k?" selected":""}>${v}</option>`).join("")}</select>
+ <input class="sr" placeholder="ex. NF C 15-100, notice Legrand" value="${esc(s.ref||"")}"><input class="sp" placeholder="§, article, page" value="${esc(s.part||"")}">
+ <input class="se" placeholder="Édition / année" value="${esc(s.ed||"")}"><input class="su" placeholder="Lien https://… (facultatif)" value="${esc(s.url||"")}">
+ <input class="sn" placeholder="Remarque (facultatif)" value="${esc(s.note||"")}"><button type="button" class="sm danger" data-a="rmsrc" aria-label="Retirer la source">✕</button></div>`;
+const chips=()=>{$("chips").innerHTML=dLinks.map((id,i)=>{const x=byId(id);return x?`<span class="chip">${esc(label(x))}<button type="button" data-a="rml" data-i="${i}" aria-label="Retirer">✕</button></span>`:""}).join("")};
+const flist=()=>{$("flist").innerHTML=dFiles.map((f,i)=>`<span class="chip">${esc(f.label||"Fichier")}<button type="button" data-a="rmf" data-i="${i}" aria-label="Retirer">✕</button></span>`).join("")};
+function openDlg(n){
+  cur=n||null;$("err").textContent="";$("dt").textContent=n?"Modifier la notice":"Ajouter une notice";
+  $("f_brand").value=n?.brand||"";$("f_ref").value=n?refsOf(n).join(", "):"";$("f_cat").innerHTML=typeOpts(n?.cat||(types[0]||{}).name);
+  for(const k of["name","ver","year","note","info","corr"])$("f_"+k).value=n?.[k]||"";
+  $("srcs").innerHTML=(n?.sources||[]).map(srow).join("");
+  dLinks=[...(n?.links||[])];dFiles=n?(n.files||[]).map(f=>({...f})):[];chips();flist();
+  $("entries").innerHTML=notices.filter(x=>!n||x.id!==n.id).map(x=>`<option value="${esc(label(x))}">`).join("");
+  $("f_link").value="";$("f_file").value="";$("f_url").value="";
+  $("del").style.display=n?"":"none";$("del").textContent="Supprimer";$("del").dataset.sure="";
+  $("dlg").showModal();
+}
+const safeName=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9.]+/g,"-").replace(/^-+|-+$/g,"")||"fichier";
+async function prepFile(f){
+  if(/^image\//.test(f.type)&&f.size>1500000&&!/svg|gif/.test(f.type)){
+    try{const bm=await createImageBitmap(f),k=Math.min(1,2000/Math.max(bm.width,bm.height)),c=document.createElement("canvas");c.width=Math.round(bm.width*k);c.height=Math.round(bm.height*k);
+      c.getContext("2d").drawImage(bm,0,0,c.width,c.height);const bl=await new Promise(r=>c.toBlob(r,"image/jpeg",.82));
+      return{blob:bl,name:f.name.replace(/\.[^.]+$/,"")+".jpg",img:true}}catch(e){}
+  }
+  return{blob:f,name:f.name,img:/^image\//.test(f.type)};
+}
+$("save").onclick=async()=>{
+  const er=m=>{$("err").textContent=m};
+  const refs=[...new Set($("f_ref").value.split(/[,;\n]+/).map(x=>x.trim()).filter(Boolean))];
+  const sources=[...$("srcs").querySelectorAll(".srow")].map(r=>({k:r.querySelector(".sk").value,ref:r.querySelector(".sr").value.trim(),part:r.querySelector(".sp").value.trim(),ed:r.querySelector(".se").value.trim(),url:r.querySelector(".su").value.trim(),note:r.querySelector(".sn").value.trim()})).filter(s=>s.ref||s.url||s.note);
+  if(sources.some(s=>s.url&&!/^https:\/\//i.test(s.url)))return er("Les liens des sources doivent commencer par https://");
+  const url=$("f_url").value.trim();if(url&&!/^https:\/\//i.test(url))return er("Le lien vers la notice doit commencer par https://");
+  const id=cur?cur.id:rid();
+  const d={id,brand:$("f_brand").value.trim(),refs,cat:$("f_cat").value,sources,links:dLinks.filter(byId),files:[...dFiles],added:cur?.added||Date.now(),upd:Date.now()};
+  for(const k of["name","ver","year","note","info","corr"])d[k]=$("f_"+k).value.trim();
+  if(url)d.files.push({url,label:"Notice (lien)",img:false});
+  if(!d.brand||!refs.length)return er("Marque et au moins une référence obligatoires.");
+  if(!d.files.length&&!$("f_file").files.length)return er("Joignez la notice (PDF, photo ou scan) ou un lien.");
+  const dup=dupOf(d,id);if(dup)return er(`Doublon : « ${label(dup)} » existe déjà. Modifiez-la, ou précisez la version.`);
+  const big=[...$("f_file").files].find(f=>f.size>50e6);if(big)return er(`« ${big.name} » dépasse 50 Mo.`);
+  $("save").disabled=true;
+  try{
+    const used=new Set(d.files.map(f=>f.path).filter(Boolean)),ch=[];
+    for(const f of $("f_file").files){
+      er("Préparation de « "+f.name+" »…");const p=await prepFile(f);let nm=safeName(p.name),path=`fichiers/${id}/${nm}`,i=2;
+      while(used.has(path)){path=`fichiers/${id}/${nm.replace(/(\.[^.]+)?$/,"-"+i+++"$1")}`}used.add(path);
+      ch.push({path,b64:b64(new Uint8Array(await p.blob.arrayBuffer()))});
+      local[path]=URL.createObjectURL(p.blob);d.files.push({path,label:f.name,img:p.img});
+    }
+    const removed=(cur?.files||[]).filter(f=>f.path&&!d.files.some(x=>x.path===f.path));
+    const before=notices;notices=cur?notices.map(n=>n.id===id?d:n):[...notices,d];
+    try{
+      const rel=[id,...others(d).map(x=>x.id),...(d.links||[]),...(cur?.links||[])];
+      ch.push(jsonCh("data/notices.json",notices),...await seoChanges([...new Set(rel)]),...removed.map(f=>({path:f.path,del:true})));
+      await commit(ch,`${cur?"Modification":"Ajout"} : ${d.brand} ${refs.join(", ")}`,er);
+    }catch(x){notices=before;throw x}
+    er("");$("dlg").close();render();warn("Enregistré. Les visiteurs verront la mise à jour d'ici 1 à 2 minutes.");
+  }catch(x){er("Échec : "+(x.message||x));try{await loadAll();render()}catch(e){}}
+  $("save").disabled=false;
+};
+$("del").onclick=async()=>{const b=$("del");if(!b.dataset.sure){b.dataset.sure=1;b.textContent="Confirmer la suppression";return}
+  b.disabled=true;const before=notices,rel=others(cur).map(x=>x.id);
+  try{notices=notices.filter(n=>n.id!==cur.id);
+    await commit([jsonCh("data/notices.json",notices),...await seoChanges(rel,[cur.id]),...(cur.files||[]).filter(f=>f.path).map(f=>({path:f.path,del:true}))],`Suppression : ${label(cur)}`);
+    $("dlg").close();render();warn("Notice supprimée. Les visiteurs verront la mise à jour d'ici 1 à 2 minutes.")}
+  catch(x){notices=before;$("err").textContent="Échec : "+(x.message||x)}b.disabled=false};
+$("cancel").onclick=()=>$("dlg").close();
+$("f_link").onchange=()=>{const v=$("f_link").value,x=notices.find(y=>label(y)===v&&(!cur||y.id!==cur.id));if(x&&!dLinks.includes(x.id)){dLinks.push(x.id);chips()}$("f_link").value=""};
+
+/* ---------- clics ---------- */
+document.addEventListener("click",async e=>{
+  const t=e.target.closest("[data-tab],[data-a]");if(!t)return;
+  if(t.dataset.tab){tab=t.dataset.tab;return render()}
+  const a=t.dataset.a,id=t.dataset.id;
+  if(a==="go"){e.preventDefault();tab="list";["q","fb","ft","fs"].forEach(k=>$(k).value="");render();focusCard(id);return}
+  if(a==="edit")return openDlg(byId(id));
+  if(a==="addsrc")return $("srcs").insertAdjacentHTML("beforeend",srow({k:"norme"}));
+  if(a==="rmsrc")return t.closest(".srow").remove();
+  if(a==="rml"){dLinks.splice(+t.dataset.i,1);return chips()}
+  if(a==="rmf"){dFiles.splice(+t.dataset.i,1);return flist()}
+  if(a==="regen"){t.disabled=true;try{await regenAll(t);warn("Référencement mis à jour : "+notices.length+" pages de notices et le plan du site.")}catch(x){warn("Échec : "+(x.message||x))}t.disabled=false;t.textContent="Tout régénérer";return}
+  if(a==="tsave"||a==="tdel"){
+    const r=t.closest(".trow"),i=+r.dataset.i;
+    if(a==="tdel"&&!t.dataset.s){t.dataset.s=1;t.textContent="Sûr ?";return}
+    const old=i>=0?types[i].name:null,nt=[...types];
+    if(a==="tdel")nt.splice(i,1);
+    else{const name=r.querySelector(".tn").value.trim(),fam=r.querySelector(".tf").value,al=r.querySelector(".ta").value.split(",").map(x=>x.trim()).filter(Boolean);
+      if(!name)return;if(nt.some((x,j)=>j!==i&&norm(x.name)===norm(name)))return warn("Ce type existe déjà.");
+      if(i>=0)nt[i]={name,fam,al};else nt.push({name,fam,al})}
+    t.disabled=true;try{const ch=[jsonCh("data/types.json",nt)],nn=a==="tsave"&&old&&old!==nt[i].name?nt[i].name:null;
+      if(nn){const hit=notices.filter(n=>n.cat===old);hit.forEach(n=>n.cat=nn);ch.push(jsonCh("data/notices.json",notices),...await seoChanges(hit.map(n=>n.id)))}
+      await commit(ch,nn?"Renommage du type "+old:"Types d'appareil");types=nt;render()}
+    catch(x){warn("Échec : "+(x.message||x));await loadAll();render()}
+  }
+});
+function focusCard(id){const el=document.querySelector(`[data-nid="${CSS.escape(id)}"]`);if(el){el.scrollIntoView({block:"center"});el.classList.add("hl");setTimeout(()=>el.classList.remove("hl"),1800)}}
+["q","fb","ft","fs"].forEach(k=>$(k)[k==="q"?"oninput":"onchange"]=render);
+$("add").onclick=()=>openDlg(null);
+
+/* ---------- connexion ---------- */
+$("login").onclick=()=>{const g=guess();$("c_owner").value=cfg.owner||g.owner;$("c_repo").value=cfg.repo||g.repo;$("c_branch").value=cfg.branch||"main";$("c_tok").value=cfg.tok||"";$("c_err").textContent="";$("c_out").style.display=editor?"":"none";$("dlog").showModal()};
+$("c_cancel").onclick=()=>$("dlog").close();
+$("c_out").onclick=()=>{cfg={};try{localStorage.removeItem("na_cfg")}catch(e){}editor=false;$("dlog").close();start()};
+$("c_ok").onclick=async()=>{
+  cfg={owner:$("c_owner").value.trim(),repo:$("c_repo").value.trim(),branch:$("c_branch").value.trim()||"main",tok:$("c_tok").value.trim()};
+  $("c_err").textContent="Vérification…";
+  try{const r=await api("");if(!r.ok)throw new Error(r.status===401?"clé refusée":r.status===404?"dépôt introuvable, ou la clé n'y a pas accès":"erreur "+r.status);
+    const j=await r.json();if(!j.permissions||!j.permissions.push)throw new Error("la clé n'a pas le droit d'écriture sur ce dépôt");
+    try{localStorage.setItem("na_cfg",JSON.stringify(cfg))}catch(e){}$("dlog").close();start()}
+  catch(x){$("c_err").textContent="Connexion impossible : "+x.message}
+};
+async function start(){
+  editor=!!(cfg.tok&&cfg.owner&&cfg.repo);
+  try{await loadAll();warn("")}catch(x){warn("Impossible de charger les notices : "+(x.message||x));if(editor){editor=false;try{await loadAll()}catch(e){}}}
+  render();const h=decodeURIComponent(location.hash.slice(1));if(h&&byId(h))focusCard(h);
+  if(editor)try{const st=await repoTree();if(!st.files["sitemap.xml"]){warn("Première connexion : création des pages de référencement…");await regenAll();warn("Pages de référencement créées. Pensez à inscrire le site dans Google Search Console (onglet Référencement).")}}catch(x){}
+}
+start();
+}
+</script>
+</body>
+</html>

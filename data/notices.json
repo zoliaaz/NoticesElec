@@ -1,0 +1,235 @@
+[
+ {
+  "id": "leg04056",
+  "brand": "Legrand",
+  "refs": [
+   "040 56",
+   "040 59",
+   "040 58",
+   "040 50",
+   "040 54",
+   "040 33",
+   "040 38",
+   "040 41",
+   "040 49",
+   "040 53",
+   "040 55"
+  ],
+  "name": "Contacteurs modulaires 16/20 A Lexic (dont 040 56 heures creuses)",
+  "cat": "Contacteur jour/nuit",
+  "ver": "gamme Lexic",
+  "year": "1998-2000",
+  "note": "Le PDF regroupe la page catalogue (contacteurs heures creuses et EJP), la fiche câblage du 040 56 et la fiche technique F8030B commune à toute la gamme.",
+  "info": "",
+  "corr": "",
+  "sources": [
+   {
+    "k": "fab",
+    "ref": "Legrand, fiche technique F8030B — contacteur modulaire 16/20 A",
+    "part": "déclassement, schéma de câblage",
+    "ed": "9.11.98",
+    "url": "",
+    "note": "dans le PDF joint"
+   },
+   {
+    "k": "fab",
+    "ref": "Legrand, fiche câblage Lexic — contacteur pour tarif heures creuses réf. 040 56",
+    "part": "",
+    "ed": "",
+    "url": "",
+    "note": "dans le PDF joint"
+   },
+   {
+    "k": "norme",
+    "ref": "NF EN 61095",
+    "part": "protection contre les courts-circuits, distance de sectionnement",
+    "ed": "",
+    "url": "",
+    "note": "citée par la fiche technique"
+   }
+  ],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/leg04056/notice-legrand-040-56.pdf",
+    "label": "Notice Legrand 040 56 (catalogue, fiche câblage, fiche technique).pdf",
+    "img": false
+   },
+   {
+    "path": "fichiers/leg04056/fiche-cablage-040-56.png",
+    "label": "Fiche câblage Legrand 040 56",
+    "img": true
+   },
+   {
+    "path": "fichiers/leg04056/schema-cablage-f8030b.png",
+    "label": "Schéma de câblage (fiche technique F8030B)",
+    "img": true
+   }
+  ],
+  "added": 1795548000000,
+  "upd": 1795548000000
+ },
+ {
+  "id": "hagereh136p",
+  "brand": "Hager",
+  "refs": [
+   "EH 136P",
+   "EH 135P"
+  ],
+  "name": "Programmateurs horaires fil pilote 24 h, 1 zone",
+  "cat": "Gestionnaire fil pilote",
+  "ver": "",
+  "year": "2001",
+  "note": "",
+  "info": "",
+  "corr": "",
+  "sources": [
+   {
+    "k": "fab",
+    "ref": "Hager, notice EH 135P / EH 136P",
+    "part": "instructions d'installation, p. 4",
+    "ed": "2001",
+    "url": "",
+    "note": "EH 135P : version synchrone, sans réserve de marche ; EH 136P : quartz, réserve 150 h"
+   }
+  ],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/hagereh136p/notice-hager-eh135p-eh136p.pdf",
+    "label": "Notice Hager EH 135P - EH 136P.pdf",
+    "img": false
+   },
+   {
+    "path": "fichiers/hagereh136p/raccordements-eh135p-eh136p.jpg",
+    "label": "Raccordements EH 135P / EH 136P (3 schémas Hager)",
+    "img": true
+   }
+  ],
+  "added": 1795548000000,
+  "upd": 1795548000000
+ },
+ {
+  "id": "leg41911",
+  "brand": "Legrand",
+  "refs": [
+   "419 11"
+  ],
+  "name": "Détecteur de passage pour sonnerie",
+  "cat": "Détecteur de mouvement / présence",
+  "ver": "",
+  "year": "2002",
+  "note": "",
+  "info": "",
+  "corr": "",
+  "sources": [
+   {
+    "k": "fab",
+    "ref": "Legrand, notice 419 11",
+    "part": "NT 65 371/02",
+    "ed": "2002",
+    "url": "",
+    "note": "PDF joint"
+   }
+  ],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/leg41911/notice-legrand-419-11.pdf",
+    "label": "Notice Legrand 419 11.pdf",
+    "img": false
+   },
+   {
+    "path": "fichiers/leg41911/raccordement-419-11.png",
+    "label": "Raccordement d'un ou plusieurs détecteurs (notice Legrand)",
+    "img": true
+   }
+  ],
+  "added": 1795548000000,
+  "upd": 1795548000000
+ },
+ {
+  "id": "abbtwa1",
+  "brand": "ABB",
+  "refs": [
+   "TWA-1",
+   "TWA-2",
+   "2CSM204365R1341",
+   "2CSM204375R1341"
+  ],
+  "name": "Horloges astronomiques TWA-1 (1 canal) et TWA-2 (2 canaux)",
+  "cat": "Programmateur / Horloge",
+  "ver": "",
+  "year": "",
+  "note": "",
+  "info": "",
+  "corr": "",
+  "sources": [
+   {
+    "k": "fab",
+    "ref": "ABB, notice TWA-1 / TWA-2",
+    "part": "partie française, p. 23 à 33",
+    "ed": "",
+    "url": "",
+    "note": "PDF joint, copie issue d'all-guides.com"
+   },
+   {
+    "k": "norme",
+    "ref": "NF C 15-100",
+    "part": "protection du produit",
+    "ed": "",
+    "url": "",
+    "note": "citée par la notice, avec l'IEC 60364-1"
+   }
+  ],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/abbtwa1/notice-abb-twa-1-twa-2.pdf",
+    "label": "Notice ABB TWA-1 - TWA-2.pdf",
+    "img": false
+   },
+   {
+    "path": "fichiers/abbtwa1/raccordement-twa-1-twa-2.png",
+    "label": "Raccordement 1 voie / 2 voies (notice ABB)",
+    "img": true
+   }
+  ],
+  "added": 1795548000000,
+  "upd": 1795547551913
+ },
+ {
+  "id": "bredf4",
+  "brand": "Bis Electric",
+  "refs": [
+   "BREDF4"
+  ],
+  "name": "Boîtier relais 175 Hz Tempo / EJP / heures creuses, 4 contacts secs",
+  "cat": "Relais de signal tarifaire 175 Hz",
+  "ver": "",
+  "year": "2012",
+  "note": "Notice consultable sur le site du fabricant (lien).",
+  "info": "",
+  "corr": "",
+  "sources": [
+   {
+    "k": "fab",
+    "ref": "Bis Electric, notice BREDF4",
+    "part": "tableau d'état des contacts C1 à C4",
+    "ed": "0112",
+    "url": "https://www.bis-electric.com/media/technical/document/BREDF4/NOTICE_BREDF4.pdf",
+    "note": ""
+   }
+  ],
+  "links": [],
+  "files": [
+   {
+    "url": "https://www.bis-electric.com/media/technical/document/BREDF4/NOTICE_BREDF4.pdf",
+    "label": "Notice PDF (site Bis Electric)",
+    "img": false
+   }
+  ],
+  "added": 1795545940310,
+  "upd": 1795545940310
+ }
+]
