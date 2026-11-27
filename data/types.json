@@ -172,12 +172,11 @@
   ]
  },
  {
-  "name": "Chauffe-eau / Thermostat ECS",
+  "name": "Chauffe-eau",
   "fam": "Chauffage / ECS",
   "al": [
    "cumulus",
-   "ballon",
-   "thermostat chauffe-eau"
+   "ballon"
   ]
  },
  {
