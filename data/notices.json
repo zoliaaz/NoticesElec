@@ -157,13 +157,7 @@
    "2CSM204365R1341",
    "2CSM204375R1341"
   ],
-  "name": "Horloges astronomiques TWA-1 (1 canal) et TWA-2 (2 canaux)",
   "cat": "Programmateur / Horloge",
-  "ver": "",
-  "year": "",
-  "note": "",
-  "info": "",
-  "corr": "",
   "sources": [
    {
     "k": "fab",
@@ -172,14 +166,6 @@
     "ed": "",
     "url": "",
     "note": "PDF joint, copie issue d'all-guides.com"
-   },
-   {
-    "k": "norme",
-    "ref": "NF C 15-100",
-    "part": "protection du produit",
-    "ed": "",
-    "url": "",
-    "note": "citée par la notice, avec l'IEC 60364-1"
    }
   ],
   "links": [],
@@ -196,7 +182,13 @@
    }
   ],
   "added": 1795548000000,
-  "upd": 1795547551913
+  "upd": 1795776058539,
+  "name": "Horloges astronomiques TWA-1 (1 canal) et TWA-2 (2 canaux)",
+  "ver": "",
+  "year": "",
+  "note": "",
+  "info": "",
+  "corr": ""
  },
  {
   "id": "bredf4",
