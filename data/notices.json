@@ -238,5 +238,36 @@
   "note": "",
   "info": "",
   "corr": ""
+ },
+ {
+  "id": "mwzgz4pf9nac",
+  "brand": "Schneider",
+  "refs": [
+   "IC2000P+",
+   "CCT15483"
+  ],
+  "cat": "Interrupteur crépusculaire",
+  "sources": [],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/mwzgz4pf9nac/notice-interrupteur-crepusculaire-schneider-ic2000p-cct15483-hw.pdf",
+    "label": "Notice interrupteur crépusculaire schneider ( IC2000p+) - CCT15483 _HW.pdf",
+    "img": false
+   },
+   {
+    "path": "fichiers/mwzgz4pf9nac/notice-4-horloge-schneider-ic2000p-cct15483.pdf",
+    "label": "Notice-4 horloge Schneider ic2000p+ cct15483.pdf",
+    "img": false
+   }
+  ],
+  "added": 1795813473939,
+  "upd": 1795813473939,
+  "name": "Interrupteur crépusculaire",
+  "ver": "",
+  "year": "",
+  "note": "",
+  "info": "",
+  "corr": ""
  }
 ]
