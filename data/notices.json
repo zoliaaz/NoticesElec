@@ -176,17 +176,11 @@
  },
  {
   "id": "bredf4",
-  "brand": "Bis Electric",
+  "brand": "EDF",
   "refs": [
-   "BREDF4"
+   "GRT01"
   ],
-  "name": "Boîtier relais 175 Hz Tempo / EJP / heures creuses, 4 contacts secs",
   "cat": "Relais de signal tarifaire 175 Hz",
-  "ver": "",
-  "year": "2012",
-  "note": "Notice consultable sur le site du fabricant (lien).",
-  "info": "",
-  "corr": "",
   "sources": [
    {
     "k": "fab",
@@ -203,10 +197,26 @@
     "url": "https://www.bis-electric.com/media/technical/document/BREDF4/NOTICE_BREDF4.pdf",
     "label": "Notice PDF (site Bis Electric)",
     "img": false
+   },
+   {
+    "path": "fichiers/bredf4/relais-4x2-ordres-edf-hc.jpeg.jpg",
+    "label": "Relais 4x2 ordres EDF HC.jpeg.jpg",
+    "img": true
+   },
+   {
+    "path": "fichiers/bredf4/relais-acde-branchement-relais-2.jpg",
+    "label": "Relais ACDE - branchement_relais 2.jpg",
+    "img": true
    }
   ],
   "added": 1795545940310,
-  "upd": 1795545940310
+  "upd": 1795779000859,
+  "name": "Relais 4x2 ordres ACDE 175 Hz heures creuses",
+  "ver": "GRT01",
+  "year": "",
+  "note": "Notice consultable sur le site du fabricant (lien).",
+  "info": "",
+  "corr": ""
  },
  {
   "id": "mwyvcvtzyf4h",
