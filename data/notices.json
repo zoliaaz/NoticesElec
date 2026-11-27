@@ -76,13 +76,7 @@
    "EH 136P",
    "EH 135P"
   ],
-  "name": "Programmateurs horaires fil pilote 24 h, 1 zone",
   "cat": "Gestionnaire fil pilote",
-  "ver": "",
-  "year": "2001",
-  "note": "",
-  "info": "",
-  "corr": "",
   "sources": [
    {
     "k": "fab",
@@ -104,10 +98,21 @@
     "path": "fichiers/hagereh136p/raccordements-eh135p-eh136p.jpg",
     "label": "Raccordements EH 135P / EH 136P (3 schémas Hager)",
     "img": true
+   },
+   {
+    "path": "fichiers/hagereh136p/catalogue-michaud-gel-d-etancheite-mihn707-fiche-1-.pdf",
+    "label": "Catalogue -  Michaud Gel d'étanchéité - (MIHN707_FICHE_1).pdf",
+    "img": false
    }
   ],
   "added": 1795548000000,
-  "upd": 1795548000000
+  "upd": 1795776790764,
+  "name": "Programmateurs horaires fil pilote 24 h, 1 zone",
+  "ver": "",
+  "year": "2001",
+  "note": "",
+  "info": "",
+  "corr": ""
  },
  {
   "id": "leg41911",
