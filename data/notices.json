@@ -181,23 +181,9 @@
    "GRT01"
   ],
   "cat": "Relais de signal tarifaire 175 Hz",
-  "sources": [
-   {
-    "k": "fab",
-    "ref": "Bis Electric, notice BREDF4",
-    "part": "tableau d'état des contacts C1 à C4",
-    "ed": "0112",
-    "url": "https://www.bis-electric.com/media/technical/document/BREDF4/NOTICE_BREDF4.pdf",
-    "note": ""
-   }
-  ],
+  "sources": [],
   "links": [],
   "files": [
-   {
-    "url": "https://www.bis-electric.com/media/technical/document/BREDF4/NOTICE_BREDF4.pdf",
-    "label": "Notice PDF (site Bis Electric)",
-    "img": false
-   },
    {
     "path": "fichiers/bredf4/relais-4x2-ordres-edf-hc.jpeg.jpg",
     "label": "Relais 4x2 ordres EDF HC.jpeg.jpg",
@@ -210,7 +196,7 @@
    }
   ],
   "added": 1795545940310,
-  "upd": 1795779000859,
+  "upd": 1795779063498,
   "name": "Relais 4x2 ordres ACDE 175 Hz heures creuses",
   "ver": "GRT01",
   "year": "",
