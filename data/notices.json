@@ -269,5 +269,35 @@
   "note": "",
   "info": "",
   "corr": ""
+ },
+ {
+  "id": "mwzh64hrqhfh",
+  "brand": "Hager",
+  "refs": [
+   "EH110",
+   "EH111",
+   "EH171",
+   "EH110A",
+   "EH111A",
+   "EH171A"
+  ],
+  "cat": "Interrupteur horaire / Horloge",
+  "sources": [],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/mwzh64hrqhfh/notice-horloge-eh111-hager-.pdf",
+    "label": "Notice Horloge EH111 Hager .pdf",
+    "img": false
+   }
+  ],
+  "added": 1795813800255,
+  "upd": 1795813800255,
+  "name": "Interrupteur horaire",
+  "ver": "",
+  "year": "",
+  "note": "",
+  "info": "",
+  "corr": ""
  }
 ]
