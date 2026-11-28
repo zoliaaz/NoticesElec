@@ -158,15 +158,10 @@
     "path": "fichiers/abbtwa1/notice-abb-twa-1-twa-2.pdf",
     "label": "Notice ABB TWA-1 - TWA-2.pdf",
     "img": false
-   },
-   {
-    "path": "fichiers/abbtwa1/raccordement-twa-1-twa-2.png",
-    "label": "Raccordement 1 voie / 2 voies (notice ABB)",
-    "img": true
    }
   ],
   "added": 1795548000000,
-  "upd": 1795776058539,
+  "upd": 1795855512119,
   "name": "Horloges astronomiques TWA-1 (1 canal) et TWA-2 (2 canaux)",
   "ver": "",
   "year": "",
