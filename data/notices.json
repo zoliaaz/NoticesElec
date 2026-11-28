@@ -294,5 +294,35 @@
   "note": "",
   "info": "",
   "corr": ""
+ },
+ {
+  "id": "mx0icfcauxix",
+  "brand": "Aiphone",
+  "refs": [
+   "GF-1D",
+   "GF-AD",
+   "GF-BC",
+   "GF-AZ",
+   "PS-2410DIN",
+   "GF-VBC"
+  ],
+  "cat": "Interphone / Visiophone",
+  "sources": [],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/mx0icfcauxix/aiphone-systeme-gf.pdf",
+    "label": "Aiphone Système GF.pdf",
+    "img": false
+   }
+  ],
+  "added": 1795876240043,
+  "upd": 1795876240043,
+  "name": "Système GF - Interphone AIphone",
+  "ver": "",
+  "year": "",
+  "note": "",
+  "info": "Pour corriger des dysfonctionnement, déprogrammer et reprogrammer le combiné en défaut. Fonctionne parfois.",
+  "corr": ""
  }
 ]
