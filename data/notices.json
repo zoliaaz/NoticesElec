@@ -324,5 +324,30 @@
   "note": "",
   "info": "Pour corriger des dysfonctionnement, déprogrammer et reprogrammer le combiné en défaut. Fonctionne parfois.",
   "corr": ""
+ },
+ {
+  "id": "mx0ieif7eeax",
+  "brand": "Aiphone",
+  "refs": [
+   "GF-1D"
+  ],
+  "cat": "Interphone / Visiophone",
+  "sources": [],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/mx0ieif7eeax/aiphone-manuel-gf-gf-1d-.pdf",
+    "label": "Aiphone - manuel GF (GF-1D).pdf",
+    "img": false
+   }
+  ],
+  "added": 1795876337347,
+  "upd": 1795876337347,
+  "name": "Combiné interphone Aiphone",
+  "ver": "Combiné seul",
+  "year": "",
+  "note": "",
+  "info": "",
+  "corr": ""
  }
 ]
