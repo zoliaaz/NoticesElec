@@ -212,7 +212,7 @@ const pageDesc=n=>{const t=`Notice ${n.brand} ${refsOf(n).join(", ")}${n.name?",
 function pageHtml(n,base){
   const up=f=>f.path?"../"+encPath(f.path):(/^https:\/\//i.test(f.url||"")?f.url:""),fs=n.files||[],im=fs.filter(f=>isImg(f)&&up(f)),dl=fs.filter(f=>!isImg(f)&&up(f)),ot=others(n);
   const ln=[...new Set([...(n.links||[]),...notices.filter(x=>(x.links||[]).includes(n.id)).map(x=>x.id)])].map(byId).filter(Boolean);
-  const ld={"@context":"https://schema.org","@type":"TechArticle","headline":pageTitle(n),"inLanguage":"fr","about":{"@type":"Product","brand":{"@type":"Brand","name":n.brand},"name":n.name||refsOf(n)[0],"mpn":refsOf(n)[0],"category":n.cat||undefined},"url":base+"n/"+n.id+".html","dateModified":new Date(n.upd||Date.now()).toISOString().slice(0,10)};
+ const ld={"@context":"https://schema.org","@type":"TechArticle","headline":pageTitle(n),"inLanguage":"fr","url":base+"n/"+n.id+".html","dateModified":new Date(n.upd||Date.now()).toISOString().slice(0,10)};
   return `<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(pageTitle(n))} | Notices Archives</title>
