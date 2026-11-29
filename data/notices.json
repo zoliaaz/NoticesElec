@@ -158,15 +158,10 @@
     "path": "fichiers/abbtwa1/notice-abb-twa-1-twa-2.pdf",
     "label": "Notice ABB TWA-1 - TWA-2.pdf",
     "img": false
-   },
-   {
-    "path": "fichiers/abbtwa1/raccordement-twa-1-twa-2.png",
-    "label": "Raccordement 1 voie / 2 voies (notice ABB)",
-    "img": true
    }
   ],
   "added": 1795548000000,
-  "upd": 1795776058539,
+  "upd": 1795855512119,
   "name": "Horloges astronomiques TWA-1 (1 canal) et TWA-2 (2 canaux)",
   "ver": "",
   "year": "",
@@ -196,12 +191,12 @@
    }
   ],
   "added": 1795545940310,
-  "upd": 1795779167781,
+  "upd": 1795855568189,
   "name": "Relais 4x2 ordres ACDE 175 Hz heures creuses",
   "ver": "GRT01",
   "year": "",
   "note": "Notice consultable sur le site du fabricant (lien).",
-  "info": "DT semble être double tarif",
+  "info": "",
   "corr": ""
  },
  {
@@ -234,6 +229,122 @@
   "upd": 1795777164072,
   "name": "Contacteur J/N",
   "ver": "",
+  "year": "",
+  "note": "",
+  "info": "",
+  "corr": ""
+ },
+ {
+  "id": "mwzgz4pf9nac",
+  "brand": "Schneider",
+  "refs": [
+   "IC2000P+",
+   "CCT15483"
+  ],
+  "cat": "Interrupteur crépusculaire",
+  "sources": [],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/mwzgz4pf9nac/notice-interrupteur-crepusculaire-schneider-ic2000p-cct15483-hw.pdf",
+    "label": "Notice interrupteur crépusculaire schneider ( IC2000p+) - CCT15483 _HW.pdf",
+    "img": false
+   },
+   {
+    "path": "fichiers/mwzgz4pf9nac/notice-4-horloge-schneider-ic2000p-cct15483.pdf",
+    "label": "Notice-4 horloge Schneider ic2000p+ cct15483.pdf",
+    "img": false
+   }
+  ],
+  "added": 1795813473939,
+  "upd": 1795813473939,
+  "name": "Interrupteur crépusculaire",
+  "ver": "",
+  "year": "",
+  "note": "",
+  "info": "",
+  "corr": ""
+ },
+ {
+  "id": "mwzh64hrqhfh",
+  "brand": "Hager",
+  "refs": [
+   "EH110",
+   "EH111",
+   "EH171",
+   "EH110A",
+   "EH111A",
+   "EH171A"
+  ],
+  "cat": "Interrupteur horaire / Horloge",
+  "sources": [],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/mwzh64hrqhfh/notice-horloge-eh111-hager-.pdf",
+    "label": "Notice Horloge EH111 Hager .pdf",
+    "img": false
+   }
+  ],
+  "added": 1795813800255,
+  "upd": 1795813800255,
+  "name": "Interrupteur horaire",
+  "ver": "",
+  "year": "",
+  "note": "",
+  "info": "",
+  "corr": ""
+ },
+ {
+  "id": "mx0icfcauxix",
+  "brand": "Aiphone",
+  "refs": [
+   "GF-1D",
+   "GF-AD",
+   "GF-BC",
+   "GF-AZ",
+   "PS-2410DIN",
+   "GF-VBC"
+  ],
+  "cat": "Interphone / Visiophone",
+  "sources": [],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/mx0icfcauxix/aiphone-systeme-gf.pdf",
+    "label": "Aiphone Système GF.pdf",
+    "img": false
+   }
+  ],
+  "added": 1795876240043,
+  "upd": 1795876240043,
+  "name": "Système GF - Interphone AIphone",
+  "ver": "",
+  "year": "",
+  "note": "",
+  "info": "Pour corriger des dysfonctionnement, déprogrammer et reprogrammer le combiné en défaut. Fonctionne parfois.",
+  "corr": ""
+ },
+ {
+  "id": "mx0ieif7eeax",
+  "brand": "Aiphone",
+  "refs": [
+   "GF-1D"
+  ],
+  "cat": "Interphone / Visiophone",
+  "sources": [],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/mx0ieif7eeax/aiphone-manuel-gf-gf-1d-.pdf",
+    "label": "Aiphone - manuel GF (GF-1D).pdf",
+    "img": false
+   }
+  ],
+  "added": 1795876337347,
+  "upd": 1795876337347,
+  "name": "Combiné interphone Aiphone",
+  "ver": "Combiné seul",
   "year": "",
   "note": "",
   "info": "",
