@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Notices Archives – notices d'anciens appareils électriques</title>
-<meta name="description" content="Archive gratuite de notices d'anciens appareils électriques : contacteurs, télérupteurs, programmateurs, horloges, relais… Notices PDF et schémas de raccordement.">
 <style>
 /* VOICE: atelier, pratique, sobre
    IDEA: le classeur de notices de l'électricien
@@ -61,7 +60,6 @@ footer{max-width:920px;margin:auto;padding:0 16px 32px;color:var(--mut);font-siz
 <body>
 <header>
   <div><h1>⚡ Notices <span>Archives</span></h1>
-  <p class="sub">Notices d'anciens appareils électriques.</p></div>
   <button id="login" class="sm">Connexion</button>
 </header>
 <main>
@@ -81,18 +79,12 @@ footer{max-width:920px;margin:auto;padding:0 16px 32px;color:var(--mut);font-siz
 <section class="idx"><h2>Index des notices</h2><ul>
 <!--LISTE-->
 <li><a href="n/abbtwa1.html">Notice ABB TWA-1, TWA-2, 2CSM204365R1341… – Horloges astronomiques TWA-1 (1 canal) et TWA-2 (2 canaux)</a></li>
-<li><a href="n/mx0icfcauxix.html">Notice Aiphone GF-1D, GF-AD, GF-BC… – Système GF - Interphone AIphone</a></li>
-<li><a href="n/mx0ieif7eeax.html">Notice Aiphone GF-1D – Combiné interphone Aiphone</a></li>
-<li><a href="n/bredf4.html">Notice EDF GRT01 – Relais 4x2 ordres ACDE 175 Hz heures creuses</a></li>
+<li><a href="n/bredf4.html">Notice Bis Electric BREDF4 – Boîtier relais 175 Hz Tempo / EJP / heures creuses, 4 contacts secs</a></li>
 <li><a href="n/hagereh136p.html">Notice Hager EH 136P, EH 135P – Programmateurs horaires fil pilote 24 h, 1 zone</a></li>
-<li><a href="n/mwzh64hrqhfh.html">Notice Hager EH110, EH111, EH171… – Interrupteur horaire</a></li>
 <li><a href="n/leg04056.html">Notice Legrand 040 56, 040 59, 040 58… – Contacteurs modulaires 16/20 A Lexic (dont 040 56 heures creuses)</a></li>
 <li><a href="n/leg41911.html">Notice Legrand 419 11 – Détecteur de passage pour sonnerie</a></li>
-<li><a href="n/mwzgz4pf9nac.html">Notice Schneider IC2000P+, CCT15483 – Interrupteur crépusculaire</a></li>
-<li><a href="n/mwyvcvtzyf4h.html">Notice Télémécanique NV1-CC431 – Contacteur J/N</a></li>
 <!--/LISTE-->
 </ul></section>
-<footer>Les notices restent la propriété de leurs fabricants. Pour signaler une erreur, demander le retrait d'un fichier ou autre, me contacter sur <a href="https://github.com/zoliaaz/NoticesElec">GitHub.</a></footer>
 
 <dialog id="dlg">
   <h2 id="dt"></h2>
@@ -216,7 +208,7 @@ const pageDesc=n=>{const t=`Notice ${n.brand} ${refsOf(n).join(", ")}${n.name?",
 function pageHtml(n,base){
   const up=f=>f.path?"../"+encPath(f.path):(/^https:\/\//i.test(f.url||"")?f.url:""),fs=n.files||[],im=fs.filter(f=>isImg(f)&&up(f)),dl=fs.filter(f=>!isImg(f)&&up(f)),ot=others(n);
   const ln=[...new Set([...(n.links||[]),...notices.filter(x=>(x.links||[]).includes(n.id)).map(x=>x.id)])].map(byId).filter(Boolean);
- const ld={"@context":"https://schema.org","@type":"TechArticle","headline":pageTitle(n),"inLanguage":"fr","url":base+"n/"+n.id+".html","dateModified":new Date(n.upd||Date.now()).toISOString().slice(0,10)};
+  const ld={"@context":"https://schema.org","@type":"TechArticle","headline":pageTitle(n),"inLanguage":"fr","about":{"@type":"Product","brand":{"@type":"Brand","name":n.brand},"name":n.name||refsOf(n)[0],"mpn":refsOf(n)[0],"category":n.cat||undefined},"url":base+"n/"+n.id+".html","dateModified":new Date(n.upd||Date.now()).toISOString().slice(0,10)};
   return `<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(pageTitle(n))} | Notices Archives</title>
@@ -246,15 +238,15 @@ ${ln.length?`<h2>Voir aussi</h2><ul>${ln.map(x=>`<li><a href="${esc(x.id)}.html"
 `}
 const sortedN=()=>[...notices].sort((a,b)=>(a.brand||"").localeCompare(b.brand||"")||(refsOf(a)[0]||"").localeCompare(refsOf(b)[0]||""));
 const listHtml=()=>"\n"+sortedN().map(n=>`<li><a href="n/${esc(n.id)}.html">${esc(pageTitle(n))}</a></li>`).join("\n")+"\n";
-const sitemap=base=>`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>${esc(base)}</loc></url>\n`+sortedN().map(n=>`<url><loc>${esc(base+"n/"+n.id+".html")}</loc><lastmod>${new Date(n.upd||Date.now()).toISOString().slice(0,10)}</lastmod></url>`).join("\n")+"\n</urlset>\n";
-/* pages à (ré)écrire : ids ; renvoie les changements index + sitemap + robots en plus */
+const sitemap=base=>[base,...sortedN().map(n=>base+"n/"+n.id+".html")].join("\n")+"\n";
+/* pages à (ré)écrire : ids ; renvoie les changements index + sitemap.txt + robots en plus (et retire l'ancien sitemap.xml) */
 async function seoChanges(ids,removedIds){
   const base=baseUrl(),ch=[];
   for(const id of ids){const n=byId(id);if(n)ch.push({path:`n/${id}.html`,b64:txt64(pageHtml(n,base))})}
   for(const id of removedIds||[])ch.push({path:`n/${id}.html`,del:true});
   const ix=await ghGet("index.html");
   if(ix&&ix.includes("<!--LISTE-->"))ch.push({path:"index.html",b64:txt64(ix.replace(/<!--LISTE-->[\s\S]*?<!--\/LISTE-->/,"<!--LISTE-->"+listHtml().replace(/\$/g,"$$$$")+"<!--/LISTE-->"))});
-  ch.push({path:"sitemap.xml",b64:txt64(sitemap(base))},{path:"robots.txt",b64:txt64(`User-agent: *\nAllow: /\nSitemap: ${base}sitemap.xml\n`)});
+  ch.push({path:"sitemap.txt",b64:txt64(sitemap(base))},{path:"robots.txt",b64:txt64(`User-agent: *\nAllow: /\nSitemap: ${base}sitemap.txt\n`)},{path:"sitemap.xml",del:true});
   return ch;
 }
 async function regenAll(btn){
@@ -308,9 +300,9 @@ function renderAdm(){
     h=Object.entries(m).filter(([,s])=>s.size>1).map(([k,s])=>`<div class="card"><b>${esc(k.replace(/\|/g," · "))}</b>${[...s].map(n=>`<div class="row2"><div>${esc(label(n))}</div><div><button class="sm" data-a="edit" data-id="${esc(n.id)}">Modifier</button></div></div>`).join("")}</div>`).join("")||'<div class="empty">Aucun doublon (même marque + référence + version).</div>';
   }else if(tab==="seo"){
     h=`<div class="card"><b>Référencement Google</b>
-    <p class="note">Chaque notice a sa propre page, mise à jour à chaque enregistrement, avec un plan du site (sitemap.xml) pour Google. Adresse du site : <b>${esc(baseUrl())}</b></p>
+    <p class="note">Chaque notice a sa propre page, mise à jour à chaque enregistrement, avec un plan du site (sitemap.txt) pour Google. Adresse du site : <b>${esc(baseUrl())}</b></p>
     <p><button class="p sm" data-a="regen" style="margin-left:0">Tout régénérer</button> <span class="note">à faire une fois après la mise en ligne, ou si vous avez modifié des fichiers à la main.</span></p>
-    <p class="note">Pour Google Search Console : ajoutez la propriété « préfixe d'URL » avec l'adresse ci-dessus, validez avec le fichier HTML de vérification (à déposer dans le dépôt), puis dans « Sitemaps » envoyez <b>sitemap.xml</b>.</p></div>`;
+    <p class="note">Pour Google Search Console : ajoutez la propriété « préfixe d'URL » avec l'adresse ci-dessus, validez avec le fichier HTML de vérification (à déposer dans le dépôt), puis dans « Sitemaps » envoyez <b>sitemap.txt</b>.</p></div>`;
   }else{
     const fo=f=>FAMS.map(x=>`<option${x===f?" selected":""}>${esc(x)}</option>`).join("");
     h=types.map((t,i)=>`<div class="trow" data-i="${i}"><input class="tn" value="${esc(t.name)}"><select class="tf">${fo(t.fam)}</select><input class="ta" value="${esc((t.al||[]).join(", "))}" placeholder="synonymes, séparés par des virgules"><button class="sm" data-a="tsave">OK</button><button class="sm danger" data-a="tdel">✕</button></div>`).join("")+
@@ -435,7 +427,7 @@ async function start(){
   editor=!!(cfg.tok&&cfg.owner&&cfg.repo);
   try{await loadAll();warn("")}catch(x){warn("Impossible de charger les notices : "+(x.message||x));if(editor){editor=false;try{await loadAll()}catch(e){}}}
   render();const h=decodeURIComponent(location.hash.slice(1));if(h&&byId(h))focusCard(h);
-  if(editor)try{const st=await repoTree();if(!st.files["sitemap.xml"]){warn("Première connexion : création des pages de référencement…");await regenAll();warn("Pages de référencement créées. Pensez à inscrire le site dans Google Search Console (onglet Référencement).")}}catch(x){}
+  if(editor)try{const st=await repoTree();if(!st.files["sitemap.txt"]){warn("Première connexion : création des pages de référencement…");await regenAll();warn("Pages de référencement créées. Pensez à inscrire le site dans Google Search Console (onglet Référencement).")}}catch(x){}
 }
 start();
 }
