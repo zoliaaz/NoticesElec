@@ -349,5 +349,36 @@
   "note": "",
   "info": "",
   "corr": ""
+ },
+ {
+  "id": "mx8rn10t557c",
+  "brand": "Bticino",
+  "refs": [
+   "346000",
+   "346010",
+   "44202",
+   "346230",
+   "346991",
+   "346992",
+   "336842"
+  ],
+  "cat": "Interphone / Visiophone",
+  "sources": [],
+  "links": [],
+  "files": [
+   {
+    "path": "fichiers/mx8rn10t557c/bticino-systeme-bus-2009-64-compressed.pdf",
+    "label": "Bticino - système bus -2009_64_compressed.pdf",
+    "img": false
+   }
+  ],
+  "added": 1796375580653,
+  "upd": 1796375580653,
+  "name": "Interphone Système bus 2 fils",
+  "ver": "",
+  "year": "",
+  "note": "",
+  "info": "",
+  "corr": ""
  }
 ]
